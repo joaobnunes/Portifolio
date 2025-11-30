@@ -1,0 +1,98 @@
+/* Reset básico */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  background: #111;
+  top: 0;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  color: white;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #00d9ff;
+}
+
+.logo:hover{
+    font-size: 26px;
+    transition: 0.5s;
+}
+
+.nav-links a:hover{
+  font-size: 17px;
+  transition: 0.5s;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #04060e, #fa0202);
+    color: white;
+    padding-top: 150px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;  /* deixa a Foto de Perfil redonda */
+    margin-bottom: -1px;
+    border: 1px
+}
+
+footer { /* RODAPÉ FIXO onde mostra Direitos autorais e ETC.. */
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 9px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.about {
+    height: 100vh;
+    background: linear-gradient(to right, #04060e, #ff0202);
+    color: white;
+    padding-top: 150px;
+    text-align: center;
+}
+
+.projects {
+    height: 100vh;
+    background: linear-gradient(to right, #04060e, #ff0000);
+    color: white;
+    padding-top: 150px;
+    text-align: center;
+}
+.contact {
+    height: 100vh;
+    background: linear-gradient(to right, #04060e, #ff0000);
+    color: white;
+    padding-top: 150px;
+    text-align: center;
+}
